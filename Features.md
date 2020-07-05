@@ -4,10 +4,10 @@
 * [Right Click] Erase (can drag)
 * Color slider/palette to pick color
 * Basic saving/loading (to localStorage), export to PNG
+* Color History
 
 ### Planned Features
 
-* Color History
 * Resizing drawing window
 * Choosing the size of the palette
     * requires rework of saving/loading to localStorage
