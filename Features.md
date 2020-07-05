@@ -9,6 +9,11 @@
 
 ### Planned Features
 
+* Select Tool
+* Move Tool
+    * requires Select Tool
+* Rotate Tool
+    * requires Select Tool
 * Resizing drawing window
 * Choosing the dimensions of the drawing area
     * requires rework of saving/loading to localStorage
