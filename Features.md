@@ -10,10 +10,13 @@
 ### Planned Features
 
 * Select Tool
+    * kind of requires there to be other tools to facilitate testing
 * Move Tool
     * requires Select Tool
 * Rotate Tool
     * requires Select Tool
+* Move Eyedropper Tool to sidebar and make it toggleable
+    * kind of requires there to be other tools to facilitate testing
 * Resizing drawing window
 * Choosing the dimensions of the drawing area
     * requires rework of saving/loading to localStorage
