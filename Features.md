@@ -9,5 +9,6 @@
 ### Planned Features
 
 * Resizing drawing window
-* Choosing the size of the palette
+* Choosing the dimensions of the drawing area
     * requires rework of saving/loading to localStorage
+    * requires rework of HTML dimensions calculation
