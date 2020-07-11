@@ -7,13 +7,13 @@
 * Color slider/palette to pick color
 * Basic saving/loading (to localStorage), export to PNG
 * Color History
+* Select Tool
+* Move Tool
 
 ### Planned Features
 
-* Select Tool
-    * kind of requires there to be other tools to facilitate testing
-* Move Tool
-    * requires Select Tool
+* Undo/Redo Tool
+* Choose a custom color palette
 * Rotate Tool
     * requires Select Tool
 * Resizing drawing window
