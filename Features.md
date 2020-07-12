@@ -1,4 +1,4 @@
-### Basic Features
+## Basic Features
 
 * [Left Click] Paint (can drag)
 * [Right Click] Erase (can drag)
@@ -10,13 +10,23 @@
 * Select Tool
 * Move Tool
 
-### Planned Features
+## Planned Features
+
+### Features to work on first
 
 * Undo/Redo Tool
-* Choose a custom color palette
+* Choose color by hex value/RGB
+* Set custom color palettes
+
+### Future
+
+* Key triggers for tools / Keybindings
 * Rotate Tool
-    * requires Select Tool
-* Resizing drawing window
+* Resizing (and rotating?) drawing window
 * Choosing the dimensions of the drawing area
     * requires rework of saving/loading to localStorage (or maybe don't use localStorage at all?)
     * requires rework of HTML dimensions calculation
+
+### Distant Future
+
+* pixelart GIFs
