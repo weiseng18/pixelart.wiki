@@ -3,6 +3,7 @@
 ## Features to work on first
 
 * Undo/Redo Tool
+* Fill Tool
 * Set custom color palettes
 
 ## Future
