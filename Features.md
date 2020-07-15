@@ -14,7 +14,7 @@
 
 ## Top Menu
 
-* Basic saving/loading (to localStorage)
+* Basic saving/loading (download/localStorage)
 * Export to PNG
 
 ## Color Pickers
