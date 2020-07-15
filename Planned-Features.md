@@ -4,6 +4,7 @@
 
 * Fill Tool
 * Set custom color palettes
+* Resize selection in select tool
 
 ## Future
 
