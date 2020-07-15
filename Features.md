@@ -10,6 +10,7 @@
 * Eyedropper Tool
 * Select Tool
 * Move Tool
+* Undo/Redo Tool
 
 ## Top Menu
 
