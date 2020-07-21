@@ -2,6 +2,8 @@
 
 ## Features to work on first
 
+* Allow box cursor to exist near the edges of the draw area, even if the mouse cursor is not necessarily inside
+* Line tool with thicker lines
 * Set custom color palettes
 * Resize selection in select tool
 
