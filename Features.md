@@ -3,6 +3,7 @@
 ## Tools
 
 * Pencil Tool
+    * Can change pencil/eraser size
     * [Left Click] Paint (can drag)
     * [Right Click] Erase (can drag)
     * [Middle Click] Eyedropper (on the drawing area)
@@ -11,6 +12,8 @@
 * Select Tool
 * Move Tool
 * Undo/Redo Tool
+* Fill Tool
+* Line Tool
 
 ## Top Menu
 
