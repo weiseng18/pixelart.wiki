@@ -2,7 +2,6 @@
 
 ## Features to work on first
 
-* Fill Tool
 * Set custom color palettes
 * Resize selection in select tool
 
