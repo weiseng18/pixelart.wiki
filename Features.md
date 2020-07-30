@@ -14,6 +14,7 @@
 * Undo/Redo Tool
 * Fill Tool
 * Line Tool
+* Flip-Y Tool (flips grid about the y-axis)
 
 ## Top Menu
 
