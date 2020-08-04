@@ -15,6 +15,9 @@
 * Fill Tool
 * Line Tool
 * Flip-Y Tool (flips grid about the y-axis)
+* Flip-X Tool (flips grid about the x-axis)
+* Rotate 90 degrees Clockwise Tool
+* Rotate 90 degrees Counterclockwise Tool
 
 ## Top Menu
 
