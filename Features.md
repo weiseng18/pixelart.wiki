@@ -19,9 +19,19 @@
 * Rotate 90 degrees Clockwise Tool
 * Rotate 90 degrees Counterclockwise Tool
 
+## Start Menu
+
+* Start from scratch
+    * Can choose dimensions
+* Continue from where you left off
+    * Loads from localStorage
+* Load from local .pix
+    * Loads from local .pix file
+
 ## Top Menu
 
 * Basic saving/loading (download/localStorage)
+    * If the .pix to be loaded differs in dimension to the current grid
 * Export to PNG
 
 ## Color Pickers
