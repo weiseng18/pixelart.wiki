@@ -3,8 +3,6 @@
 ## Features to work on first
 
 * Line tool with thicker lines
-* Choosing the dimensions of the drawing area
-    * requires rework of saving/loading to localStorage (or maybe don't use localStorage at all?)
 * Flip-Y, Flip-X, Rotate 90 deg clockwise/counterclockwise (by selection)
 
 ## Future
