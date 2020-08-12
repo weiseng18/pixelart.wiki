@@ -19,6 +19,11 @@
 * Rotate 90 degrees Clockwise Tool
 * Rotate 90 degrees Counterclockwise Tool
 
+## Pixelart GIFs
+
+* Implemented GUI for frames
+    * Frames will allow the user to work on several .pix at once, will be used in a future update where the user can create pixelart GIFs
+
 ## Start Menu
 
 * Start from scratch
