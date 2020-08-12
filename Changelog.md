@@ -1,3 +1,12 @@
+# v[1.1.0](https://github.com/weiseng18/pixelart/releases/tag/1.1.0) - 2020-08-12
+
+- Implements a GUI for frames
+    - Note: Frames will allow the user to work on several .pix at once, will be used in a future update where the user can create pixelart GIFs
+    - Displaying a menu to preview all frames
+    - Choosing and displaying current frame
+    - Saving/Loading frames (i.e. a new save format, .frames)
+
+
 # v[1.0.1](https://github.com/weiseng18/pixelart/releases/tag/1.0.1) - 2020-08-07
 
  * Removed redundant paint() function in draw_area.js
