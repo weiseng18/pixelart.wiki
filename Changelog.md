@@ -1,3 +1,6 @@
+# v[1.1.1](https://github.com/weiseng18/pixelart/releases/tag/1.1.1) - 2020-08-13
+- This version fixes issue #7, #8, #9, #10.
+
 # v[1.1.0](https://github.com/weiseng18/pixelart/releases/tag/1.1.0) - 2020-08-12
 
 - Implements a GUI for frames
