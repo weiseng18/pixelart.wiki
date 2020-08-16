@@ -1,3 +1,8 @@
+# v[1.1.2](https://github.com/weiseng18/pixelart/releases/tag/1.1.2) - 2020-08-16
+- This version fixes the following issues:
+    - [#11](https://github.com/weiseng18/pixelart/issues/11)
+    - [#12](https://github.com/weiseng18/pixelart/issues/12)
+
 # v[1.1.1](https://github.com/weiseng18/pixelart/releases/tag/1.1.1) - 2020-08-13
 - This version fixes the following issues:
     - [#7](https://github.com/weiseng18/pixelart/issues/7)
