@@ -36,8 +36,7 @@
 
 ## Top Menu
 
-* Basic saving/loading (download/localStorage)
-    * If the .pix to be loaded differs in dimension to the current grid
+* Basic saving/loading (.pix/.frames)
 * Export to PNG
 
 ## Color Pickers
