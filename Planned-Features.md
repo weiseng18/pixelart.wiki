@@ -3,8 +3,7 @@
 ## Features to work on first
 
 * Copying a selection
-* Create a new frame based on current frame
-    * i.e. duplicate frame
+* Drag and drop to move frames around
 
 ## Future
 
