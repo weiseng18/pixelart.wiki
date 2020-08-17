@@ -1,3 +1,13 @@
+# v[1.2.0](https://github.com/weiseng18/pixelart/releases/tag/1.2.0) - 2020-08-17
+* Duplicate current frame
+    * With a new button on the right side of the screen (below Add New Frame), the user can choose to duplicate the current frame
+    * State and history are both copied
+* Drag and drop frames within the frame menu area
+    * This is implemented via [dragula](https://github.com/bevacqua/dragula), which covers many aspects of a drag and drop feature.
+        * Includes a shadow to show the user where the dragged frame will be placed if the user lets go of the left click
+        * Has built-in features that make the dragged frame return to its original position if it is dragged out of bounds
+    * This feature will allow the user to have greater control on the order of the frames, which will be useful when creating pixelart GIFs are implemented.
+
 # v[1.1.2](https://github.com/weiseng18/pixelart/releases/tag/1.1.2) - 2020-08-16
 - This version fixes the following issues:
     - [#11](https://github.com/weiseng18/pixelart/issues/11)
