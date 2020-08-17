@@ -24,6 +24,8 @@
 * Implemented GUI for frames
     * Frames will allow the user to work on several .pix at once, will be used in a future update where the user can create pixelart GIFs
 * Duplicate frame
+* Drag and drop for frames
+    * Can re-order current frames
 
 ## Start Menu
 
