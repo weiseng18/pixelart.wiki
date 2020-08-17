@@ -3,7 +3,6 @@
 ## Features to work on first
 
 * Copying a selection
-* Drag and drop to move frames around
 
 ## Future
 
