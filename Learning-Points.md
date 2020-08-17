@@ -16,3 +16,8 @@
     * solution 1: implement versioning from the start (to keep track of these changes)
     * solution 2: use another workflow type
     * solution 3: use github issues to track features and bugs simultaneously, and use those to keep track of changes
+
+2. git merge workflow might be equivalent to git rebase for single developer projects anyway
+
+    * can just git rebase
+    * can also force a new commit to be created, if you want each commit on master to track whole features/bug-fixes instead of single changes
