@@ -1,3 +1,10 @@
+# v[1.4.0](https://github.com/weiseng18/pixelart/releases/tag/1.4.0) - 2020-08-18
+* User can delete current frame
+* Eyedropper can be used via:
+    * Middle click during bucket tool
+    * Middle click during line tool
+        * It is disabled after the first point in the line tool is selected; however, even if it is enabled during this phase, the user is actually unable to see the actual point the user is hovering on, and thus eyedropper would be useless.
+
 # v[1.3.0](https://github.com/weiseng18/pixelart/releases/tag/1.3.0) - 2020-08-18
 This version changes the top menu to allow dropdown.
 * Functions are now grouped neatly in the type of thing they do
