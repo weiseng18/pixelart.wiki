@@ -1,3 +1,13 @@
+# v[1.3.0](https://github.com/weiseng18/pixelart/releases/tag/1.3.0) - 2020-08-18
+This version changes the top menu to allow dropdown.
+* Functions are now grouped neatly in the type of thing they do
+    * Save as ...
+    * Load from ...
+    * Add new frame
+* Less cluttering of **current** buttons
+* Allows more buttons to be added without worrying about cluttering/location on screen to add
+* Causes buttons to be only shown when the user wants to look for a function
+
 # v[1.2.1](https://github.com/weiseng18/pixelart/releases/tag/1.2.1) - 2020-08-18
 * Duplicate frame / Add new frame now causes a save to localStorage immediately
     * Previously, if the user performs a "duplicate frame" or "add new frame", this is not automatically saved to localStorage, so leaving the page will cause these changes to disappear. This could be "prevented" by performing any other action like drawing, but this should not be necessary.
