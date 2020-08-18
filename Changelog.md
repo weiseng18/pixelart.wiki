@@ -1,4 +1,4 @@
-# v[1.2.0](https://github.com/weiseng18/pixelart/releases/tag/1.2.1) - 2020-08-18
+# v[1.2.1](https://github.com/weiseng18/pixelart/releases/tag/1.2.1) - 2020-08-18
 * Duplicate frame / Add new frame now causes a save to localStorage immediately
     * Previously, if the user performs a "duplicate frame" or "add new frame", this is not automatically saved to localStorage, so leaving the page will cause these changes to disappear. This could be "prevented" by performing any other action like drawing, but this should not be necessary.
 
