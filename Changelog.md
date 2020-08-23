@@ -1,3 +1,8 @@
+# v[1.4.1](https://github.com/weiseng18/pixelart/releases/tag/1.4.1) - 2020-08-23
+This version fixes #13 and #15.
+
+The `mousedown` and `mouseup` events for select/move tool have been reworked to accurately follow intended behaviour.
+
 # v[1.4.0](https://github.com/weiseng18/pixelart/releases/tag/1.4.0) - 2020-08-18
 * User can delete current frame
 * Eyedropper can be used via:
