@@ -1,8 +1,8 @@
 # v[1.4.2](https://github.com/weiseng18/pixelart/releases/tag/1.4.2) - 2020-08-28
-This version fixes #16.
+This version fixes [#16](https://github.com/weiseng18/pixelart/issues/16).
 
 # v[1.4.1](https://github.com/weiseng18/pixelart/releases/tag/1.4.1) - 2020-08-23
-This version fixes #13 and #15.
+This version fixes [#13](https://github.com/weiseng18/pixelart/issues/13) and [#15](https://github.com/weiseng18/pixelart/issues/15).
 
 The `mousedown` and `mouseup` events for select/move tool have been reworked to accurately follow intended behaviour.
 
