@@ -1,3 +1,9 @@
+# v[1.5.0](https://github.com/weiseng18/pixelart/releases/tag/1.5.0) - 2020-08-29
+- Added keybindings to trigger tools
+    - Dynamically rendered
+- Added current keybind to tooltip of tools
+    - Dynamically rendered
+
 # v[1.4.2](https://github.com/weiseng18/pixelart/releases/tag/1.4.2) - 2020-08-28
 This version fixes [#16](https://github.com/weiseng18/pixelart/issues/16).
 
