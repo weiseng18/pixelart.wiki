@@ -2,6 +2,9 @@
 
 ## Tools
 
+* Key triggers for tools / Keybindings
+    * currently cannot be customized
+
 * Pencil Tool
     * Can change pencil/eraser size
     * [Left Click] Paint (can drag)
