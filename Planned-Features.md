@@ -16,9 +16,6 @@
 * Zooming, panning, (and rotating?) drawing window
     * with non-square grids allowed, rotating can be ambiguous
     * zooming might not be very useful if the max dimension size is only 64x64
-* Key triggers for tools / Keybindings
-    * can be implemented as a attribute of the Tool object, so it can be easily displayed
-    * can parse this attribute so that keypress event listeners are dynamically created
 
 ## Distant Future
 
