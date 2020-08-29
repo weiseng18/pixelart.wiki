@@ -1,3 +1,9 @@
+# v[1.5.1](https://github.com/weiseng18/pixelart/releases/tag/1.5.1) - 2020-08-29
+- User now cannot trigger tools via keypress while still at start menu
+- Fix issues relating to moving empty selection in select tool
+- Binded event listeners for select tool now works correctly as intended
+- Prevent multiple event listeners of the same type on selectCanvas leading to multiple triggers of `mousedown`/`mousemove`/`mouseup` effects
+
 # v[1.5.0](https://github.com/weiseng18/pixelart/releases/tag/1.5.0) - 2020-08-29
 - Added keybindings to trigger tools
     - Dynamically rendered
