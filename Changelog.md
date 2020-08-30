@@ -4,7 +4,7 @@
 - Binded event listeners for select tool now works correctly as intended
 - Prevent multiple event listeners of the same type on selectCanvas leading to multiple triggers of `mousedown`/`mousemove`/`mouseup` effects
 
-# v[1.5.0](https://github.com/weiseng18/pixelart/releases/tag/1.5.0) - 2020-08-29
+# v[1.5.0](https://github.com/weiseng18/pixelart/releases/tag/1.5.0) keybindings - 2020-08-29
 - Added keybindings to trigger tools
     - Dynamically rendered
 - Added current keybind to tooltip of tools
@@ -18,14 +18,14 @@ This version fixes [#13](https://github.com/weiseng18/pixelart/issues/13) and [#
 
 The `mousedown` and `mouseup` events for select/move tool have been reworked to accurately follow intended behaviour.
 
-# v[1.4.0](https://github.com/weiseng18/pixelart/releases/tag/1.4.0) - 2020-08-18
+# v[1.4.0](https://github.com/weiseng18/pixelart/releases/tag/1.4.0) frame / eyedropper - 2020-08-18
 * User can delete current frame
 * Eyedropper can be used via:
     * Middle click during bucket tool
     * Middle click during line tool
         * It is disabled after the first point in the line tool is selected; however, even if it is enabled during this phase, the user is actually unable to see the actual point the user is hovering on, and thus eyedropper would be useless.
 
-# v[1.3.0](https://github.com/weiseng18/pixelart/releases/tag/1.3.0) - 2020-08-18
+# v[1.3.0](https://github.com/weiseng18/pixelart/releases/tag/1.3.0) top menu - 2020-08-18
 This version changes the top menu to allow dropdown.
 * Functions are now grouped neatly in the type of thing they do
     * Save as ...
@@ -39,7 +39,7 @@ This version changes the top menu to allow dropdown.
 * Duplicate frame / Add new frame now causes a save to localStorage immediately
     * Previously, if the user performs a "duplicate frame" or "add new frame", this is not automatically saved to localStorage, so leaving the page will cause these changes to disappear. This could be "prevented" by performing any other action like drawing, but this should not be necessary.
 
-# v[1.2.0](https://github.com/weiseng18/pixelart/releases/tag/1.2.0) - 2020-08-17
+# v[1.2.0](https://github.com/weiseng18/pixelart/releases/tag/1.2.0) frames - 2020-08-17
 * Duplicate current frame
     * With a new button on the right side of the screen (below Add New Frame), the user can choose to duplicate the current frame
     * State and history are both copied
@@ -61,7 +61,7 @@ This version changes the top menu to allow dropdown.
     - [#9](https://github.com/weiseng18/pixelart/issues/9)
     - [#10](https://github.com/weiseng18/pixelart/issues/10)
 
-# v[1.1.0](https://github.com/weiseng18/pixelart/releases/tag/1.1.0) - 2020-08-12
+# v[1.1.0](https://github.com/weiseng18/pixelart/releases/tag/1.1.0) frames - 2020-08-12
 
 - Implements a GUI for frames
     - Note: Frames will allow the user to work on several .pix at once, will be used in a future update where the user can create pixelart GIFs
@@ -76,5 +76,5 @@ This version changes the top menu to allow dropdown.
  * Fixed mistake in rendering color picker body in color_picker.js
  * Added method to update tool bindings and buttons in HTML (instead of having the same code used in 2 different sections as of now, will have future uses)
 
-# v[1.0.0](https://github.com/weiseng18/pixelart/releases/tag/1.0.0) - 2020-08-05
+# v[1.0.0](https://github.com/weiseng18/pixelart/releases/tag/1.0.0) basic pixelart - 2020-08-05
 released v1.0.0 featuring a start menu, color picker, color history, some tools
