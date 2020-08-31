@@ -1,4 +1,4 @@
-# v[1.6.0](https://github.com/weiseng18/pixelart/releases/tag/1.6.0) - 2020-08-31
+# v[1.6.0](https://github.com/weiseng18/pixelart/releases/tag/1.6.0) GIF creation - 2020-08-31
 - Can now create a GIF based on the current frames
     - Features a GIF creation options menu
     - Options available for GIF creation
