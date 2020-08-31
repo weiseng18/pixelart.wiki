@@ -9,6 +9,12 @@
     * "Fix" was to use JSON.parse(JSON.stringify()), but this was not always effective, and is not really a proper way to do deep copy
     * Eventual fix was to use an external library (lodash.js)
 
+3. Need to be very careful with regards to the scope of `this`
+
+    * `this` could possibly refer to the `Window` object or the actual object in javascript
+    * using `.bind()` will be useful
+    * separately binded functions will access two different instances of the same object (?)
+
 # Git
 
 1. git rebase workflow will make it difficult to go back in time to track version changes
