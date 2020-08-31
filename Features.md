@@ -2,8 +2,12 @@
 
 ## Tools
 
+### Keybindings
+
 * Key triggers for tools / Keybindings
     * currently cannot be customized
+
+### What are the available tools?
 
 * Pencil Tool
     * Can change pencil/eraser size
@@ -26,7 +30,9 @@
 
 * Implemented GUI for frames
     * Frames will allow the user to work on several .pix at once, will be used in a future update where the user can create pixelart GIFs
+* Add frame
 * Duplicate frame
+* Delete frame
 * Drag and drop for frames
     * Can re-order current frames
 
