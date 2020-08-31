@@ -42,7 +42,11 @@
 ## Top Menu
 
 * Basic saving/loading (.pix/.frames)
-* Export to PNG
+* Add frame
+    * blank frame
+    * duplicate frame
+* Delete frame
+* Export to PNG, GIF
 
 ## Color Pickers
 
