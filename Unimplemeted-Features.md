@@ -2,8 +2,6 @@
 
 ## Features to work on first
 
-* pixelart GIFs
-
 ## Future
 
 * Copying a selection
