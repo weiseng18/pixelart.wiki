@@ -1,3 +1,10 @@
+# v[1.6.0](https://github.com/weiseng18/pixelart/releases/tag/1.6.0) - 2020-08-31
+- Can now create a GIF based on the current frames
+    - Features a GIF creation options menu
+    - Options available for GIF creation
+        - scale: 1 to 10
+        - delay between frames: 100 to 1000 ms
+
 # v[1.5.1](https://github.com/weiseng18/pixelart/releases/tag/1.5.1) - 2020-08-29
 - User now cannot trigger tools via keypress while still at start menu
 - Fix issues relating to moving empty selection in select tool
