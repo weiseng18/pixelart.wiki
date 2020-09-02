@@ -1,4 +1,4 @@
-# v[1.6.1](https://github.com/weiseng18/pixelart/releases/tag/1.6.0) GIF creation - 2020-09-02
+# v[1.6.1](https://github.com/weiseng18/pixelart/releases/tag/1.6.1) GIF creation - 2020-09-02
 The `keypress` event for tools keytriggers seems to have overwritten typing capability in the input fields for the RGB and Hex section of the color picker.
 
 This version fixes this bug, issue #17. There are other known color picker bugs, but this is the only bug that majorly affects usage, so this is released as its own version.
