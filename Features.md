@@ -53,6 +53,7 @@
     * duplicate frame
 * Delete frame
 * Export to PNG, GIF
+    * can customize scaling, delay
 
 ## Color Pickers
 
