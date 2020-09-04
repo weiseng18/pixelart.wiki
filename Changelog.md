@@ -1,3 +1,14 @@
+# v[1.7.0](https://github.com/weiseng18/pixelart/releases/tag/1.7.0) - upscale PNG 2020-09-04
+### Feature
+- User can now upscale their raw `.pix` file into a larger PNG.
+    - For example, using a 16 pixel by 16 pixel `.pix` file, user can scale up to 10x, resulting in a 160 pixel by 160 pixel `.png` file, where each pixel in the `.pix` file is represented by a 10 by 10 square in the `.png` file.
+
+### Code changes
+- CSS now has its own folder containing all the `.css` files
+    - Possibly transitioning into having more classes to store CSS attributes, and these classes can be applied to elements created in javascript, instead of setting attributes in javascript
+- tweaked 1.6 GIF options menu code to allow it to be re-used for the PNG options menu
+- moved createGIF() into save.js and renamed gif.js to savemenu.js
+
 # v[1.6.2](https://github.com/weiseng18/pixelart/releases/tag/1.6.2) - 2020-09-04
 In 1.6.0 and 1.6.1, the parameters or createGIF() were not passed into the function. This resulted in the GIF option menu to be not functional and had no effect on the exporting of GIF.
 
