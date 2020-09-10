@@ -1,5 +1,5 @@
 # v[1.7.1](https://github.com/weiseng18/pixelart/releases/tag/1.7.1) - 2020-09-10
-This release fixes #19. 
+This release fixes [#19](https://github.com/weiseng18/pixelart/issues/19). 
 
 # v[1.7.0](https://github.com/weiseng18/pixelart/releases/tag/1.7.0) - upscale PNG 2020-09-04
 ### Feature
@@ -18,7 +18,7 @@ In 1.6.0 and 1.6.1, the parameters or createGIF() were not passed into the funct
 # v[1.6.1](https://github.com/weiseng18/pixelart/releases/tag/1.6.1) - 2020-09-02
 The `keypress` event for tools keytriggers seems to have overwritten typing capability in the input fields for the RGB and Hex section of the color picker.
 
-This version fixes this bug, issue #17. There are other known color picker bugs, but this is the only bug that majorly affects usage, so this is released as its own version.
+This version fixes this bug, issue [#17](https://github.com/weiseng18/pixelart/issues/17). There are other known color picker bugs, but this is the only bug that majorly affects usage, so this is released as its own version.
 
 # v[1.6.0](https://github.com/weiseng18/pixelart/releases/tag/1.6.0) GIF creation - 2020-08-31
 - Can now create a GIF based on the current frames
