@@ -1,3 +1,6 @@
+# v[1.7.1](https://github.com/weiseng18/pixelart/releases/tag/1.7.1) - 2020-09-10
+This release fixes #19. 
+
 # v[1.7.0](https://github.com/weiseng18/pixelart/releases/tag/1.7.0) - upscale PNG 2020-09-04
 ### Feature
 - User can now upscale their raw `.pix` file into a larger PNG.
